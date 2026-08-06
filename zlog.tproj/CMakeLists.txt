@@ -1,6 +1,6 @@
 project(system_cmds-zlog)
 
-add_darling_executable(zlog
+add_osxie_executable(zlog
 	SymbolicationHelper.c
 	zlog.c
 )
@@ -10,6 +10,6 @@ target_link_libraries(zlog
 	CoreSymbolication
 )
 
-install(TARGETS zlog DESTINATION libexec/darling/usr/bin)
+install(TARGETS zlog DESTINATION libexec/osxie/usr/bin)
 
-install(FILES zlog.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(FILES zlog.1 DESTINATION libexec/osxie/usr/share/man/man1)

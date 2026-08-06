@@ -4,7 +4,7 @@ include_directories(
 	../at.tproj
 )
 
-add_darling_executable(iosim
+add_osxie_executable(iosim
 	iosim.c
 )
 
@@ -14,6 +14,6 @@ target_link_libraries(iosim
 	util
 )
 
-install(TARGETS iosim DESTINATION libexec/darling/usr/bin)
+install(TARGETS iosim DESTINATION libexec/osxie/usr/bin)
 
-install(FILES iosim.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(FILES iosim.1 DESTINATION libexec/osxie/usr/share/man/man1)

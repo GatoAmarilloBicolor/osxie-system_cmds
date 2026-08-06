@@ -9,12 +9,12 @@ add_compile_definitions(
 	DAEMON_GID=1
 )
 
-add_darling_executable(atrun
+add_osxie_executable(atrun
 	atrun.c
 )
 
-install(TARGETS atrun DESTINATION libexec/darling/usr/libexec)
+install(TARGETS atrun DESTINATION libexec/osxie/usr/libexec)
 
-install(FILES atrun.8 DESTINATION libexec/darling/usr/share/man/man8)
+install(FILES atrun.8 DESTINATION libexec/osxie/usr/share/man/man8)
 
-install(FILES com.apple.atrun.plist DESTINATION libexec/darling/System/Library/LaunchDaemons)
+install(FILES com.apple.atrun.plist DESTINATION libexec/osxie/System/Library/LaunchDaemons)

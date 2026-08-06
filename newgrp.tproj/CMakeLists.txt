@@ -1,9 +1,9 @@
 project(system_cmds-newgrp)
 
-add_darling_executable(newgrp
+add_osxie_executable(newgrp
 	newgrp.c
 )
 
-install(TARGETS newgrp DESTINATION libexec/darling/usr/bin)
+install(TARGETS newgrp DESTINATION libexec/osxie/usr/bin)
 
-install(FILES newgrp.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(FILES newgrp.1 DESTINATION libexec/osxie/usr/share/man/man1)

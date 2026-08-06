@@ -147,7 +147,7 @@ static bool
 isSupportedCPU(cpu_type_t cpu)
 {
 #if defined(__x86_64__)
-#ifdef DARLING
+#if defined(DARLING) || defined(OSXIE)
     if (((*(uint64_t*)_COMM_PAGE_CPU_CAPABILITIES64) & kIsTranslated))
         return cpu == CPU_TYPE_X86_64 || cpu == CPU_TYPE_I386 || cpu == CPU_TYPE_ARM64;
     return cpu == CPU_TYPE_X86_64 || cpu == CPU_TYPE_I386;

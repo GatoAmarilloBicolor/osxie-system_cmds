@@ -1,6 +1,6 @@
 project(system_cmds-chkpasswd)
 
-add_darling_executable(chkpasswd
+add_osxie_executable(chkpasswd
 	file_passwd.c
 	nis_passwd.c
 	od_passwd.c
@@ -15,4 +15,4 @@ target_link_libraries(chkpasswd
 	OpenDirectory
 )
 
-install(FILES chkpasswd.pam DESTINATION libexec/darling/private/etc/pam.d RENAME chkpasswd)
+install(FILES chkpasswd.pam DESTINATION libexec/osxie/private/etc/pam.d RENAME chkpasswd)

@@ -1,6 +1,6 @@
 project(system_cmds-passwd)
 
-add_darling_executable(passwd
+add_osxie_executable(passwd
 	file_passwd.c
 	nis_passwd.c
 	od_passwd.c
@@ -8,8 +8,8 @@ add_darling_executable(passwd
 	passwd.c
 )
 
-install(TARGETS passwd DESTINATION libexec/darling/usr/bin)
+install(TARGETS passwd DESTINATION libexec/osxie/usr/bin)
 
-install(FILES passwd.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(FILES passwd.1 DESTINATION libexec/osxie/usr/share/man/man1)
 
-install(FILES passwd.pam DESTINATION libexec/darling/private/etc/pam.d/passwd)
+install(FILES passwd.pam DESTINATION libexec/osxie/private/etc/pam.d/passwd)

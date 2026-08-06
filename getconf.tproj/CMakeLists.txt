@@ -9,7 +9,7 @@ include_directories(
 	${CMAKE_CURRENT_SOURCE_DIR}
 )
 
-add_darling_executable(getconf
+add_osxie_executable(getconf
 	getconf.c
 
 	../gen/getconf.tproj/confstr.c
@@ -19,6 +19,6 @@ add_darling_executable(getconf
 	../gen/getconf.tproj/sysconf.c
 )
 
-install(TARGETS getconf DESTINATION libexec/darling/usr/bin)
+install(TARGETS getconf DESTINATION libexec/osxie/usr/bin)
 
-install(FILES getconf.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(FILES getconf.1 DESTINATION libexec/osxie/usr/share/man/man1)

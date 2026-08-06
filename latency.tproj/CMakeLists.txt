@@ -1,6 +1,6 @@
 project(system_cmds-latency)
 
-add_darling_executable(latency
+add_osxie_executable(latency
 	latency.c
 )
 
@@ -9,6 +9,6 @@ target_link_libraries(latency
 	util
 )
 
-install(TARGETS latency DESTINATION libexec/darling/usr/bin)
+install(TARGETS latency DESTINATION libexec/osxie/usr/bin)
 
-install(FILES latency.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(FILES latency.1 DESTINATION libexec/osxie/usr/share/man/man1)

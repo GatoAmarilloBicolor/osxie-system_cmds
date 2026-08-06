@@ -1,9 +1,9 @@
 project(system_cmds-mkfile)
 
-add_darling_executable(mkfile
+add_osxie_executable(mkfile
 	mkfile.c
 )
 
-install(TARGETS mkfile DESTINATION libexec/darling/usr/sbin)
+install(TARGETS mkfile DESTINATION libexec/osxie/usr/sbin)
 
-install(FILES mkfile.8 DESTINATION libexec/darling/usr/share/man/man8)
+install(FILES mkfile.8 DESTINATION libexec/osxie/usr/share/man/man8)

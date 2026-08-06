@@ -1,9 +1,9 @@
 project(system_cmds-dmesg)
 
-add_darling_executable(dmesg
+add_osxie_executable(dmesg
 	dmesg.c
 )
 
-install(TARGETS dmesg DESTINATION libexec/darling/sbin)
+install(TARGETS dmesg DESTINATION libexec/osxie/sbin)
 
-install(FILES dmesg.8 DESTINATION libexec/darling/usr/share/man/man8)
+install(FILES dmesg.8 DESTINATION libexec/osxie/usr/share/man/man8)

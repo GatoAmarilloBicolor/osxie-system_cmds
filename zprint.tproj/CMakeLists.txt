@@ -8,7 +8,7 @@ add_compile_definitions(
 	KERNEL_PRIVATE
 )
 
-add_darling_executable(zprint
+add_osxie_executable(zprint
 	zprint.c
 )
 
@@ -19,8 +19,8 @@ target_link_libraries(zprint
 	util
 )
 
-install(TARGETS zprint DESTINATION libexec/darling/usr/bin)
+install(TARGETS zprint DESTINATION libexec/osxie/usr/bin)
 
-install(FILES zprint.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(FILES zprint.1 DESTINATION libexec/osxie/usr/share/man/man1)
 
-install(FILES zprint.lua DESTINATION libexec/darling/usr/share/recon)
+install(FILES zprint.lua DESTINATION libexec/osxie/usr/share/recon)

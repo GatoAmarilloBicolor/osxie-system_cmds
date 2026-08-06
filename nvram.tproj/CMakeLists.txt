@@ -1,6 +1,6 @@
 project(system_cmds-nvram)
 
-add_darling_executable(nvram
+add_osxie_executable(nvram
 	nvram.c
 )
 
@@ -9,6 +9,6 @@ target_link_libraries(nvram
 	CoreFoundation
 )
 
-install(TARGETS nvram DESTINATION libexec/darling/usr/sbin)
+install(TARGETS nvram DESTINATION libexec/osxie/usr/sbin)
 
-install(FILES nvram.8 DESTINATION libexec/darling/usr/share/man/man8)
+install(FILES nvram.8 DESTINATION libexec/osxie/usr/share/man/man8)

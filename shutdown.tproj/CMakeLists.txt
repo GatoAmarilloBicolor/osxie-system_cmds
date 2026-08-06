@@ -6,7 +6,7 @@ include_directories(
 	${CMAKE_CURRENT_BINARY_DIR}
 )
 
-add_darling_executable(shutdown
+add_osxie_executable(shutdown
 	shutdown.c
 
 	${CMAKE_CURRENT_BINARY_DIR}/kextmanagerUser.c
@@ -17,6 +17,6 @@ target_link_libraries(shutdown
 	IOKit
 )
 
-install(TARGETS shutdown DESTINATION libexec/darling/sbin)
+install(TARGETS shutdown DESTINATION libexec/osxie/sbin)
 
-install(FILES shutdown.8 DESTINATION libexec/darling/usr/share/man/man8)
+install(FILES shutdown.8 DESTINATION libexec/osxie/usr/share/man/man8)

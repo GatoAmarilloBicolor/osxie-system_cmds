@@ -1,9 +1,9 @@
 project(system_cmds-accton)
 
-add_darling_executable(accton
+add_osxie_executable(accton
 	accton.c
 )
 
-install(TARGETS accton DESTINATION libexec/darling/usr/sbin)
+install(TARGETS accton DESTINATION libexec/osxie/usr/sbin)
 
-install(FILES accton.8 DESTINATION libexec/darling/usr/share/man/man8)
+install(FILES accton.8 DESTINATION libexec/osxie/usr/share/man/man8)

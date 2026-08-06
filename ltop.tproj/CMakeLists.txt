@@ -1,6 +1,6 @@
 project(system_cmds-ltop)
 
-add_darling_executable(ltop
+add_osxie_executable(ltop
 	ltop.c
 )
 
@@ -8,6 +8,6 @@ target_link_libraries(ltop
 	util
 )
 
-install(TARGETS ltop DESTINATION libexec/darling/usr/bin)
+install(TARGETS ltop DESTINATION libexec/osxie/usr/bin)
 
-install(FILES ltop.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(FILES ltop.1 DESTINATION libexec/osxie/usr/share/man/man1)

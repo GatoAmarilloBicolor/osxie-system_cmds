@@ -1,6 +1,6 @@
 project(system_cmds-gcore)
 
-add_darling_executable(gcore
+add_osxie_executable(gcore
 	convert.c
 	corefile.c
 	dyld_shared_cache.c
@@ -18,6 +18,6 @@ target_link_libraries(gcore
 	compression
 )
 
-install(TARGETS gcore DESTINATION libexec/darling/usr/bin)
+install(TARGETS gcore DESTINATION libexec/osxie/usr/bin)
 
-install(FILES gcore.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(FILES gcore.1 DESTINATION libexec/osxie/usr/share/man/man1)

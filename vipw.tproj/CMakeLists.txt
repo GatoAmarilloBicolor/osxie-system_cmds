@@ -1,10 +1,10 @@
 project(system_cmds-vipw)
 
-add_darling_executable(vipw
+add_osxie_executable(vipw
 	pw_util.c
 	vipw.c
 )
 
-install(TARGETS vipw DESTINATION libexec/darling/usr/sbin)
+install(TARGETS vipw DESTINATION libexec/osxie/usr/sbin)
 
-install(FILES vipw.8 DESTINATION libexec/darling/usr/share/man/man8)
+install(FILES vipw.8 DESTINATION libexec/osxie/usr/share/man/man8)

@@ -1,7 +1,7 @@
 project(system_cmds-kpgo)
 
-add_darling_executable(kpgo
+add_osxie_executable(kpgo
 	kpgo.c
 )
 
-install(TARGETS kpgo DESTINATION libexec/darling/usr/bin)
+install(TARGETS kpgo DESTINATION libexec/osxie/usr/bin)

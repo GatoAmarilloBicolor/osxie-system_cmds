@@ -5,7 +5,7 @@ add_compile_definitions(
 	USE_BSM_AUDIT
 )
 
-add_darling_executable(login-exe
+add_osxie_executable(login-exe
 	login.c
 	login_audit.c
 )
@@ -17,8 +17,8 @@ target_link_libraries(login-exe
 	pam.2
 )
 
-install(TARGETS login-exe DESTINATION libexec/darling/usr/bin)
+install(TARGETS login-exe DESTINATION libexec/osxie/usr/bin)
 
-install(FILES login.1 DESTINATION libexec/darling/usr/share/man/man1)
+install(FILES login.1 DESTINATION libexec/osxie/usr/share/man/man1)
 
-install(DIRECTORY pam.d DESTINATION libexec/darling/private/etc)
+install(DIRECTORY pam.d DESTINATION libexec/osxie/private/etc)
